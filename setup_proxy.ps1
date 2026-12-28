@@ -1,4 +1,4 @@
-﻿# setup_proxy.ps1 - Windows 版 sing-box 代理初始化 (对应原 Linux 版 setup_proxy.sh)
+# setup_proxy.ps1 - Windows 版 sing-box 代理初始化 (对应原 Linux 版 setup_proxy.sh)
 # 读取环境变量 NODE_LINK, 生成 sing-box 配置并在后台启动 socks5://127.0.0.1:1080
 # 成功后将 IS_PROXY / PROXY_SERVER 写入 $env:GITHUB_ENV, 供后续步骤使用
 
