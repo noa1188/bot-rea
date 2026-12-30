@@ -2,7 +2,7 @@ name: Auto Re
 
 on:
   schedule:
-    - cron: '00 21 */2 * *' # Runs at 21:00, every 2 days
+    - cron: '08 21 */2 * *' # 每天UTC 1点 (北京时间9点, 一般都会推迟),自行根据服务到期时间调整
   workflow_dispatch:
 
 jobs:
